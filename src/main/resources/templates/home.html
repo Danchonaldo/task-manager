@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <title>Welcome</title>
+</head>
+<body>
+<div layout:fragment="content">
+    <div class="container text-center py-5">
+        <h1 class="display-4">Добро пожаловать в Combined App!</h1>
+        <p class="lead text-muted">Ваш универсальный инструмент для управления задачами и оценками студентов.</p>
+        <hr class="my-4">
+        <p>Используйте навигацию вверху, чтобы начать работу.</p>
+        <div class="mt-4">
+            <a class="btn btn-primary btn-lg" th:href="@{/tasks}" role="button">Перейти к задачам</a>
+            <a class="btn btn-secondary btn-lg" th:href="@{/students}" role="button">Посмотреть оценки</a>
+        </div>
+    </div>
+</div>
+</body>
+</html>
