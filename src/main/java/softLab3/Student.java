@@ -1,4 +1,4 @@
-package lab3;
+package softLab3;
 
 import lombok.Data;
 
@@ -9,6 +9,7 @@ public class Student {
     private String surname;
     private int exam;
     private String mark;
+
     public Student() {
     }
 

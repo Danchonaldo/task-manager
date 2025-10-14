@@ -1,4 +1,4 @@
-package lab3;
+package softLab3;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
